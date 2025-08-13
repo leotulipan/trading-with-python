@@ -12,12 +12,10 @@ class PlannedOrder:
 
 
 def plan_buys_for_symbol(symbol: str) -> List[PlannedOrder]:
-    # Placeholder logic for tranche buys
     del symbol
     return []
 
 
 def plan_sells_for_symbol(symbol: str) -> List[PlannedOrder]:
-    # Placeholder logic for tranche sells
     del symbol
     return []

@@ -1,13 +1,11 @@
 from pathlib import Path
 import sqlite3
-from typing import Optional
 
 
 def ensure_bootstrap(db_path: Path) -> None:
     db_path.parent.mkdir(parents=True, exist_ok=True)
     with sqlite3.connect(db_path) as conn:
         cur = conn.cursor()
-        # Newsletter entries
         cur.execute(
             """
             CREATE TABLE IF NOT EXISTS newsletter_entries (
@@ -21,7 +19,6 @@ def ensure_bootstrap(db_path: Path) -> None:
             )
             """
         )
-        # Manual symbol overrides
         cur.execute(
             """
             CREATE TABLE IF NOT EXISTS symbol_overrides (

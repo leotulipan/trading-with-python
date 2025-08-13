@@ -11,10 +11,4 @@ class MappedSymbol:
 
 
 def match_symbol(symbol_raw: str) -> MappedSymbol:
-    # Placeholder matching logic
-    return MappedSymbol(
-        symbol_raw=symbol_raw,
-        ibkr_symbol=None,
-        instrument_type=None,
-        status="non_tradable",
-    )
+    return MappedSymbol(symbol_raw=symbol_raw, ibkr_symbol=None, instrument_type=None, status="non_tradable")

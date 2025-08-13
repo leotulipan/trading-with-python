@@ -1,6 +1,6 @@
 from dataclasses import dataclass
 from datetime import datetime
-from typing import Iterable, List, Optional
+from typing import List, Optional
 
 
 @dataclass(frozen=True)
@@ -14,10 +14,5 @@ class NewsletterRow:
 
 
 def parse_newsletter_to_rows(text: str, source_type: str, validity: str) -> List[NewsletterRow]:
-    """Parse newsletter raw text into normalized rows. Placeholder implementation.
-
-    This is intentionally minimal to keep bootstrapping tests lightweight.
-    """
-    del source_type, validity  # placeholders
-    del text
+    del text, source_type, validity
     return []

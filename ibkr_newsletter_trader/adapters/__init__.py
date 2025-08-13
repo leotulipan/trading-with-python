@@ -1,0 +1,1 @@
+"""Broker API adapters (e.g., ib_insync, Client Portal)."""
